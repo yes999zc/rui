@@ -13,6 +13,19 @@
 
 </div>
 
+> [!IMPORTANT]
+> **项目停止更新公告 · 请移步下一代纯 Rust 音箱本体项目「Home Mate · 小瑞」**
+>
+> 本仓库（第一代 `rui`：Python / FastAPI 外部 Docker 主机方案）**已停止功能更新与维护**，代码仅作历史归档保留。
+>
+> 我们已使用**纯 Rust** 从零重写并彻底升级了技术路线——将核心大脑、Web 控制台、硬件网关与离线热词/神经网络 VAD **100% 直接运行在音箱本体内部**（无需外部 Docker 服务器；在小爱音箱 Pro `LX06` 上支持**零刷机双系统无损共存 + 喊不同唤醒词秒切系统**）。新老用户请全面移步至新一代项目：
+> - **官方网站**：**[https://mymate.homes](https://mymate.homes)**
+> - **核心大脑与控制台主仓**：**[yes999zc/home-mate](https://github.com/yes999zc/home-mate)**
+> - **小米小爱音箱 Pro (`LX06`) 专属网关**：**[yes999zc/home-mate-gateway-lx06](https://github.com/yes999zc/home-mate-gateway-lx06)**
+> - **亚马逊 Echo Dot 2 (`RS03QR`) 专属网关**：**[yes999zc/home-mate-gateway-dot2](https://github.com/yes999zc/home-mate-gateway-dot2)**
+>
+> *This repository (1st-gen `rui`) is no longer maintained. Please move to its next-generation pure-Rust, 100% on-speaker successor **[Home Mate · 小瑞](https://github.com/yes999zc/home-mate)** ([https://mymate.homes](https://mymate.homes)).*
+
 ![控制台 v2 · 设备页（本地演示实例，示例数据）](docs/assets/console-v2-devices.png)
 
 Latest release: https://github.com/yes999zc/rui/releases
@@ -128,6 +141,15 @@ cat console-token.txt         # 控制台 token；之后也可用 `rui token` �
 ---
 
 # English
+
+> [!IMPORTANT]
+> **Notice: This Project Is No Longer Maintained — Move to [Home Mate · 小瑞](https://github.com/yes999zc/home-mate)**
+>
+> First-generation `rui` (external Python/Docker server architecture) is **no longer actively updated**. It has been superseded by **[Home Mate · 小瑞](https://mymate.homes)**, a ground-up **pure-Rust rewrite that runs 100% inside the speaker hardware itself** (with non-invasive dual-system coexistence and wake-word system switching on Xiaomi LX06):
+> - **Official Website**: **[https://mymate.homes](https://mymate.homes)**
+> - **Core Brain & Web Console**: **[yes999zc/home-mate](https://github.com/yes999zc/home-mate)**
+> - **Xiaomi AI Speaker Pro (`LX06`) Gateway**: **[yes999zc/home-mate-gateway-lx06](https://github.com/yes999zc/home-mate-gateway-lx06)**
+> - **Amazon Echo Dot 2 (`RS03QR`) Gateway**: **[yes999zc/home-mate-gateway-dot2](https://github.com/yes999zc/home-mate-gateway-dot2)**
 
 ## What this is, and who it is for
 
