@@ -1,3 +1,15 @@
+> [!IMPORTANT]
+> **本仓库已停止更新并公开存档 / This repository is archived and no longer maintained.**
+>
+> **小瑞（`rui`）** 已全面重构并迁移至新一代开源项目 **Home Mate**。本仓库仅作历史归档保留，不再接收新功能或维护更新，请移步至 Home Mate 生态仓库：
+> - **Home Mate 核心大脑与控制台**（纯 Rust + Vue 3，支持全双工 S2S 与多房间仲裁）：**[yes999zc/home-mate](https://github.com/yes999zc/home-mate)**
+> - **Linux 硬件网关**（Echo Dot 2 / 小爱音箱 Pro LX06）：**[yes999zc/home-mate-gateway-linux](https://github.com/yes999zc/home-mate-gateway-linux)**
+> - **Android 通用网关与小瑞桌宠**：**[yes999zc/home-mate-gateway-android](https://github.com/yes999zc/home-mate-gateway-android)**
+> - **ESP32-S3 桌面屏幕与无屏网关**：**[yes999zc/home-mate-gateway-esp32](https://github.com/yes999zc/home-mate-gateway-esp32)**
+> - **官方网站与部署指引**：**[https://mymate.homes](https://mymate.homes)**
+>
+> *This repository is archived for historical reference only. Active development has moved to **[yes999zc/home-mate](https://github.com/yes999zc/home-mate)** and the Home Mate gateway repositories. Visit **[https://mymate.homes](https://mymate.homes)** for the latest releases and quickstart guides.*
+
 <div align="center">
 
 # 小瑞 · rui
